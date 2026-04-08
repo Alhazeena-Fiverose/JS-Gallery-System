@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="js gallery System">
+  <title>JS Gallery System</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="gallery-wrapper">
+    <div class="gallery-card">
+      <h1>JS Gallery System</h1>
+      <p class="subtitle">Simple image gallery with previous and next buttons</p>
+
+      <div class="slider-container">
+        <button class="nav-btn prev-btn" id="prevBtn">&#10094;</button>
+
+        <div class="image-frame">
+          <img id="mainImage" src="" alt="Gallery Image" />
+          <div class="image-overlay">
+            <h2 id="imageTitle"></h2>
+            <p id="imageCount"></p>
+          </div>
+        </div>
+
+        <button class="nav-btn next-btn" id="nextBtn">&#10095;</button>
+      </div>
+
+      <div class="dots-container" id="dotsContainer"></div>
+
+      <div class="thumbnail-container" id="thumbnailContainer"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
